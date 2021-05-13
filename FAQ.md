@@ -2,37 +2,37 @@ Q: When will the map be available?
 
 A: To be honest, non of us know, we are hoping for it to be released by summer.
 
-
+-
 
 Q: I am a quest user, Can I still join the group?
 
 A: Yes! The only role restricted to PCVR is the noodle role due to the need to playtest your modification just so you don’t accidentally break the map.
 
-
+-
 
 Q: Why did you pick Ghost of all songs?
 
 A: We are doing this mostly as a tribute towards the mapped DankruptMemer who created a series of ghost maps increasing in difficulty as people beat it.
 
-
+-
 
 Q: Will the custom sabers be available for quest?
 
 A: No, not currently BUT if you can port sabers to quest feel free to send Raz0rBeam#1763 a DM as he created the sabers.
 
-
+-
 
 Q: What difficulty will the map be?
 
 A: We are aiming for an E+++ difficulty.
 
-
+-
 
 Q: What if I cannot beat the difficulty?
 
 A: We are looking at creating a no-note experience if you are unable to beat the map as we understand some newer players will nit have the skill required to beat the song.
 
-
+-
 
 Q: I am missing one of the requirements, can I still join the project)
 
