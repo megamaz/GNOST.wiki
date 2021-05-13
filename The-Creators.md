@@ -2,7 +2,7 @@
 ***
 These people are the people that make Operation: GNOST run smoothly. These people are,
 
-* SuperMemer417 (Head of Operations)
+* SuperMemer417 (Head of Operations, mapper, noodler, lighter)
 * Raz0rBeam (Head of Models/Sabers)
 * megamaz (Organizer)
 * Touqai (Noodler)
