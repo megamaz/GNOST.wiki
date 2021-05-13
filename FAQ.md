@@ -37,3 +37,27 @@ A: We are looking at creating a no-note experience if you are unable to beat the
 Q: I am missing one of the requirements, can I still join the project)
 
 A: It really depends, if you don’t have chromapper then you do have a chance but if you have no experience with noodle or chroma and you can’t map at a professional level then you have less of a chance of joining but as stated we do offer other positions.
+
+-
+
+Q: Can I playtest?
+
+A: Yes! Just DM one of the staff!
+
+-
+
+Q: What will happen in the future after GNOST is finished.
+
+A: Honestly, we have no idea but we are hoping to carry on making more maps as a group.
+
+-
+
+Q: What sort of credit do I get if I were to join.
+
+A: You will be mentioned in the song description and may be included in a secret we may be having.
+
+-
+
+Q: Where can I find who worked on what?
+
+A: We do not have a full list available yet but it will come soon.
