@@ -10,7 +10,7 @@ Operation: GNOST is a collab of many mappers and modelers to create a unique exp
 
 Have a question? DM any of us for help!
 
-* SuperMemer417:3522
+* SuperMemer417#3522
 * megamaz#1020
 * Raz0rBeam#1763
 * TommyTheTom#7644
