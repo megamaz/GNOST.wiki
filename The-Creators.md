@@ -9,4 +9,4 @@ These people are the people that make Operation: GNOST run smoothly. These peopl
 * Balloonie (Noodler)
 * GHØSƬ (Lighter)
 * Kilgo (Mapper)
-* TommyTheTom (mapper, noodler, lighter, the man does it all)
+* TommyTheTom (aka. Tea Drinker) (mapper, noodler, lighter, the man does it all)
