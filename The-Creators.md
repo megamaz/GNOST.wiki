@@ -1,3 +1,5 @@
+
+***
 These people are the people that make Operation: GNOST run smoothly. These people are,
 
 * SuperMemer417 (Head of Operations)
@@ -8,5 +10,3 @@ These people are the people that make Operation: GNOST run smoothly. These peopl
 * GHØSƬ (Lighter)
 * Kilgo (Mapper)
 * TommyTheTom (mapper, noodler, lighter, the man does it all)
-
-Click on People for more information!
